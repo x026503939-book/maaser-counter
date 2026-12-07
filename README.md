@@ -1,0 +1,2 @@
+# maaser-counter
+ניהול כספים
